@@ -4,20 +4,23 @@ Mathematician and Data & AI Analyst at Deloitte Digital, Madrid.
 
 I turn data into decisions: measurement, customer analytics and AI workflows for retail, consumer and luxury clients. This is where I build machine learning end to end, from the business question to a result you can act on.
 
-### 2027 portfolio
+### 2027 portfolio: from business question to AI solution
 
-Eight end-to-end projects. Each one starts with a question a client would actually ask.
+Nine projects, grouped by what the client is asking.
 
-| Project | The question | Planned |
-| --- | --- | --- |
-| churn-explainability | Which customers leave, and why? | Jan–Feb 2027 |
-| fraud-detection | How much fraud can we stop without annoying good customers? | Mar 2027 |
-| demand-forecasting | How much will we sell, and how much stock do we need? | Apr–May 2027 |
-| uplift-ab-testing | Did the campaign work, or was it luck? | May–Jun 2027 |
-| mini-gpt | What is really inside a language model? | Jul–Aug 2027 |
-| rag-enterprise-docs | Can an assistant answer from our documents without making things up? | Sep 2027 |
-| tool-using-agent | What can an agent do on its own, and at what risk? | Oct 2027 |
-| mlops-churn-api | How do we use this model on Monday? | Nov 2027 |
+| | Project | The question | Planned |
+| --- | --- | --- | --- |
+| **Measure** | retail-media-incrementality | Do in-store screens actually sell more? | Dec 2026–Jan 2027 |
+| **Automate with AI** | rag-evaluation | Can an assistant answer from our documents without making things up? | Jan–Feb 2027 |
+| **Predict & decide** | demand-pricing | How much will we sell, and at what price? | Feb–Mar 2027 |
+| **Automate with AI** | llm-document-extraction | What do thousands of documents really say? | Apr 2027 |
+| **Measure** | uplift-ab-testing | Did the campaign work, or was it luck? | May 2027 |
+| **Predict** | churn-explainability | Which customers leave, and why? | Jun 2027 |
+| **Decide** | robust optimization (below) | What do we decide when the data is uncertain? | Jul 2027 |
+| **Automate with AI** | agent-process-automation | Which steps of a process can an agent take on, and at what risk? | Sep 2027 |
+| **Ship** | mlops-demand-api | How do we use this model on Monday? | Oct–Nov 2027 |
+
+All projects use public or simulated data.
 
 ### Earlier work
 
