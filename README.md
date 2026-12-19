@@ -22,6 +22,32 @@ Nine projects, grouped by what the client is asking.
 
 All projects use public or simulated data.
 
+### Mi equipo de agentes
+
+Ocho agentes de IA, cada uno con su personalidad. Python calcula, la IA redacta o revisa, y la última palabra es mía.
+
+<img src="assets/meet-the-team.svg" alt="Carolina en su gallina, con sus ocho agentes alrededor" width="100%">
+
+| | Agente | Qué hace | Cómo suena |
+|---|---|---|---|
+| 🎧 | dj-bezos | Orquesta: reparte el trabajo y junta las piezas | «Tranqui, que esto lo mezclo yo.» |
+| 🗣️ | maruja-charo | Datos (y cotilleos) | «Yo no digo nada… pero ahí lo dejo.» |
+| 🎬 | panchoeditor-mauricio | Vídeos e imágenes, con logos y envases reales | «¡Órale! Ahorita de verdad, no ahorita mexicano.» |
+| 🪞 | espejito | Medición: ¿funcionó o fue suerte? | «La respuesta es: no concluyente.» |
+| 🎩 | whisperer-arturito | Mi carrera: CV, perfil y presentaciones | «Acércate, que esto no lo sabe nadie…» |
+| 👑 | queen-lawrence | Estilista y director creativo: cómo se ve todo | «Mari, esto no es un look. Es un trámite.» |
+| 🧠 | cerebrito-filomena | Mi segundo cerebro | «Técnicamente, eso ya lo hablamos el 3 de marzo.» |
+| 💌 | secre-loli | Cumpleaños y amistades al día | «Cielo, llevas 47 días sin escribirle.» |
+
+```
+Carolina                     ← la última palabra, siempre
+├── dj-bezos                 ← qué se hace y cuándo
+│   ├── maruja-charo · espejito · whisperer-arturito
+│   └── cerebrito-filomena · secre-loli
+└── queen-lawrence           ← cómo se ve
+    └── panchoeditor-mauricio
+```
+
 ### Earlier work
 
 - [Optimization under uncertainty](https://github.com/carolinaenriqz/Optimization-Algorithms-for-Uncertain-Knapsack-Problem): stochastic and robust models for the knapsack problem, with the computational experiments from my BSc thesis.
