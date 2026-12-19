@@ -24,9 +24,7 @@ All projects use public or simulated data.
 
 ### Mi equipo de agentes
 
-Ocho agentes de IA, cada uno con su personalidad. Python calcula, la IA redacta o revisa, y la última palabra es mía.
-
-<img src="assets/meet-the-team.svg" alt="Carolina en su gallina, con sus ocho agentes alrededor" width="100%">
+Ocho agentes de IA, cada uno con su personalidad. Todos trabajan para mí y todos opinan en todo. Python calcula, la IA redacta o revisa, y la última palabra es mía.
 
 | | Agente | Qué hace | Cómo suena |
 |---|---|---|---|
