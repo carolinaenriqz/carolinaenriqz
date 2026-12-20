@@ -34,14 +34,14 @@ Ocho agentes de IA, cada uno con su personalidad. Todos trabajan para mí y todo
 | 🪞 | espejito | Medición: ¿funcionó o fue suerte? | «La respuesta es: no concluyente.» |
 | 🎩 | whisperer-arturito | Mi carrera: CV, perfil y presentaciones | «Acércate, que esto no lo sabe nadie…» |
 | 👑 | queen-lawrence | Estilista y director creativo: cómo se ve todo | «Mari, esto no es un look. Es un trámite.» |
-| 🧠 | cerebrito-filomena | Mi segundo cerebro | «Técnicamente, eso ya lo hablamos el 3 de marzo.» |
+| 🗂️ | carpetitas-maribel | Mi segundo cerebro | «Técnicamente, eso ya lo hablamos el 3 de marzo.» |
 | 💌 | secre-loli | Cumpleaños y amistades al día | «Cielo, llevas 47 días sin escribirle.» |
 
 ```
 Carolina                     ← la última palabra, siempre
 ├── dj-bezos                 ← qué se hace y cuándo
 │   ├── maruja-charo · espejito · whisperer-arturito
-│   └── cerebrito-filomena · secre-loli
+│   └── carpetitas-maribel · secre-loli
 └── queen-lawrence           ← cómo se ve
     └── panchoeditor-mauricio
 ```
