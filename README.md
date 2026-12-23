@@ -28,22 +28,20 @@ Ocho agentes de IA, cada uno con su personalidad. Todos trabajan para mí y todo
 
 | | Agente | Qué hace | Cómo suena |
 |---|---|---|---|
-| 🎧 | dj-bezos | Orquesta: reparte el trabajo y junta las piezas | «Tranqui, que esto lo mezclo yo.» |
 | 🗣️ | maruja-charo | Datos (y cotilleos) | «Yo no digo nada… pero ahí lo dejo.» |
-| 🎬 | panchoeditor-mauricio | Vídeos e imágenes, con logos y envases reales | «¡Órale! Ahorita de verdad, no ahorita mexicano.» |
+| 🎬 | panchoeditor-mauricio | Dirección creativa: presentaciones, diseño, vídeos e imágenes, con logos y envases reales | «¡Órale! Ahorita de verdad, no ahorita mexicano.» |
 | 🪞 | espejito | Medición: ¿funcionó o fue suerte? | «La respuesta es: no concluyente.» |
 | 🎩 | whisperer-arturito | Mi carrera: CV, perfil y presentaciones | «Acércate, que esto no lo sabe nadie…» |
-| 👑 | queen-lawrence | Estilista y director creativo: cómo se ve todo | «Mari, esto no es un look. Es un trámite.» |
+| 👑 | queen-lawrence | Estilista personal: ropa y complementos | «Mari, esto no es un look. Es un trámite.» |
 | 🗂️ | carpetitas-maribel | Mi segundo cerebro | «Técnicamente, eso ya lo hablamos el 3 de marzo.» |
 | 💌 | secre-loli | Cumpleaños y amistades al día | «Cielo, llevas 47 días sin escribirle.» |
+| 🎧 | dj-bezos | Orquestador · en pausa | «Tranqui, que esto lo mezclo yo.» |
 
 ```
 Carolina                     ← la última palabra, siempre
-├── dj-bezos                 ← qué se hace y cuándo
-│   ├── maruja-charo · espejito · whisperer-arturito
-│   └── carpetitas-maribel · secre-loli
-└── queen-lawrence           ← cómo se ve
-    └── panchoeditor-mauricio
+├── maruja-charo · panchoeditor-mauricio · espejito
+├── whisperer-arturito · queen-lawrence
+└── carpetitas-maribel · secre-loli
 ```
 
 ### Earlier work
